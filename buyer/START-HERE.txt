@@ -1,0 +1,26 @@
+TELEPROMPTER
+Read your script and film yourself at the same time.
+
+{{LIVE}}ON iPHONE
+  1. Open the link in Safari.
+  2. Tap Share, then Add to Home Screen.
+  3. Open Teleprompter from your home screen. Allow the camera and microphone.
+
+ON ANDROID
+  1. Open the link in Chrome.
+  2. Tap the menu, then Add to Home screen or Install app.
+  3. Open Teleprompter from your home screen. Allow the camera and microphone.
+
+YOUR FIRST VIDEO
+  1. Tap Scripts. Write one, upload a Word or text file, or use the script builder.
+  2. Tap Read this script.
+  3. Press the red button. Read the line next to the amber arrow.
+  4. Tap Share or save video. Tap Get captions if you want a caption file.
+
+Save videos you want to keep. Your browser can clear them from the app.
+
+HOST YOUR OWN COPY (OPTIONAL)
+  Unzip this download. On a computer, drag the "app" folder onto
+  https://app.netlify.com/drop and open the https link it gives you on your phone.
+  The app won't work by opening index.html from your files, because phones only
+  allow the camera on a secure web address.
